@@ -17,6 +17,7 @@ tempo real.
 
 # MONTAGEM
 
+Antes de montar a estação completamente pela primeira vez, recomenda-se a familiarização completa com os [Componentes do GPS Trimble R4](https://github.com/ITVRoC/GPS-Trimble-RTK/wiki/Componentes-GPS-Trimble-RTK.)
 ## Base
 São necessários os componentes a seguir pra realizar a montagem da base da estação:
 
@@ -29,11 +30,28 @@ São necessários os componentes a seguir pra realizar a montagem da base da est
 * Tripé da antena externa
 * Bateria
 
-Primeiramente, montar o tripé CRAIN GPS base e acoplar a base nivelante. Em seguida utilizar a barra extensora de 0,25 acoplando-a à base. Após tal montagem, prenda o GPS BASE na ponta da extensora. **OBS: Nunca ligar o GPS BASE sem antes conectar a antena.** Encaixar a base TDL450H em uma das pernas do Tripé. Após a montagem completa, utilize a base niveladora para ajustar o GPS Base, mantendo-o sempre nivelado.
+Primeiramente, montar o tripé CRAIN GPS base e acoplar a base nivelante. Em seguida utilizar a barra extensora de 0,25 acoplando-a à base. Após tal montagem, prenda o GPS BASE na ponta da extensora. **OBS: Nunca ligar o GPS BASE sem antes conectar a antena.** Encaixar a base TDL450H em uma das pernas do Tripé. Após a montagem completa, utilize a base niveladora para ajustar o GPS Base, mantendo-o sempre nivelado. Em seguida, montar o tripé da antena do rádio e a haste de apoio da antena próximo ao GPS Base. Montar o conjunto de antenas do rádio externo e encaixa-lo na haste do tripé de rádio.
 
-Em seguida, montar o tripé da antena do rádio e a haste de apoio da antena próximo ao GPS Base. Montar o conjunto de antenas do rádio externo e encaixa-lo na haste do tripé de rádio. É possível ajustar a altura da antena de rádio atravéz da haste de apoio a até 2.5m. Após a montagem, conecte a saída da antena ao rádio TDL450H. Com o cabo de 3 terminais (Lemo de 7 pinos, Lemo de 5 pinos e Adaptador Xt para baterias) Conecte a base TDL450 a porta 1 do GPS BASE. Com a base e antena conectadas, ligar a bateria no sistema. A antena do rádio deve ser montada no local mais alto possível, com o aumento de duas vezes da altura da antena, o sinal melhora em 40%.
+![Antenas da base](https://user-images.githubusercontent.com/44469467/62782569-eb76d000-ba90-11e9-90fa-03170e8e12c0.png)
+
+![Antena rádio base](https://user-images.githubusercontent.com/44469467/62782767-45779580-ba91-11e9-95b2-e4a034fb2c80.png)
+
+Após a montagem, conecte a saída da antena ao rádio TDL450H (Entrada de rosca, parte superior do TDL450H). Com o cabo de 3 terminais (Lemo de 7 pinos, Lemo de 5 pinos e Adaptador Xt para baterias) Conecte a base TDL450 a porta 1 do GPS BASE. 
+
+![Conexões TDL450H](https://user-images.githubusercontent.com/44469467/62783149-2decdc80-ba92-11e9-822a-6ba1e3f3e462.png)
+
+![Conexão GPS Base](https://user-images.githubusercontent.com/44469467/62783207-4ceb6e80-ba92-11e9-8992-ffded1260664.png)
+
+A antena do rádio deve ser montada no local mais alto possível, com o aumento de duas vezes da altura da antena, o sinal melhora em 40%. É possível ajustar a altura da antena de rádio atravéz da haste de apoio a até 2.5m.
+
+![Montagem completa](https://user-images.githubusercontent.com/44469467/62783274-6db3c400-ba92-11e9-8105-af364ffa3018.png)
+
+Para a alimentação da Base, deve-se utilizar uma bateria de 12v DC. Caso esteja utilizando um conversor DC/DC, conecte à sua saída de 12V. **IMPORTANTE: ** Conferir a polaridade da ligação antes de ligar a bateria ao sistema. Para mais informação veja a [alimentação do sistema.](https://github.com/ITVRoC/GPS-Trimble-RTK/wiki/Componentes-GPS-Trimble-RTK#alimenta%C3%A7%C3%A3o) 
 
 Em alguns casos, apenas a bateria externa não será suficiente para o funcionamento correto do GPS, logo, deve-se utilizar a bateria do GPS BASE junto com a alimentação da bateria. 
+
+
+
 
 ## Rover
 
@@ -46,6 +64,11 @@ Componentes necessário:
 * Suporte para controladora
 
 Primeiramente, conectar a antena de rádio ao GPS ROVER. Em seguida, encaixá-lo no bastão de duas secções. Caso preciso, utilizar o bipé do rover para mante-lo fixo em algum ponto. Após a montagem, conectar a bateria no GPS ROVER. **OBS: Nunca ligar o GPS ROVER sem antes conectar a antena.**
+
+![image](https://user-images.githubusercontent.com/44469467/62787650-8c6a8880-ba9b-11e9-8af9-ddeee6576b12.png)
+
+![image](https://user-images.githubusercontent.com/44469467/62787721-b15efb80-ba9b-11e9-9627-48130d437486.png)
+
 
 # CARACTERISTICAS GPS R4
 
