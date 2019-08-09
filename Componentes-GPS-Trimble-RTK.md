@@ -127,7 +127,7 @@ Para suporte do nível:
 
 Para a alimentação da estação, é necessário:
 
-* Fonte de alimentação continua de 12V para o TDL450H e GPS Base
+* Fonte de alimentação continua de 12V (para o TDL450H e GPS Base) e conversor DC/DC caso necessário.
 
 
 ![Bateria para a estação](https://user-images.githubusercontent.com/44469467/62150460-6e9b6780-b2d4-11e9-9fdf-f3524896d598.png)
@@ -135,6 +135,11 @@ Para a alimentação da estação, é necessário:
 
 ![Conversor DC/DC](https://user-images.githubusercontent.com/44469467/62150431-5cb9c480-b2d4-11e9-9b75-a70a761733b3.png)
 
+* Fios para alimentação da base 
+
+![image](https://user-images.githubusercontent.com/44469467/62785165-75756780-ba96-11e9-8b78-38049bddc2f5.png)
+
+![image](https://user-images.githubusercontent.com/44469467/62785260-ae154100-ba96-11e9-97eb-e4e74c5d0da6.png)
 
 * Bateria para Rover e Base
 
