@@ -1,20 +1,3 @@
-## MÉTODOS DE POSICIONAMENTO - GPS 
-
-O GPS possui 3 métodos para calcular a posição do receptor, sendo eles:
-
-### Absoluto
-Utiliza o receptor isoldado, realizando medições de pseudodistância sem nenhum tipo de correção.
-
-### Relativo
-O  método de posicionamento relativo é aquele em que as observações são realizadas por, pelo menos, dois receptores GPS, sendo um instalado em um local cujas coordenadas são conhecidas (estação de referência) e outro nos pontos a determinar (estação móvel), formando assim um vetor ou linha de base. Para o cálculo do vetor formado são usadas as equações da pseudodistância através do código e da fase portadora.
-
-### Diferencial 
-
-O posicionamento diferencial (DGPS) consiste no posicionamento de uma estação móvel, por meio de correções diferenciais de pseudodistâncias, geradas por uma estação de referência através do protocolo de comunicação RTCM (Radio Technical Commission for Maritime Services). Provém alta precisão, podendo fornecer erros na escala de centímetros. 
-
-Dentro do método diferencial existe ainda o sistema **RTK**. O sistema RTK (Posicionamento Cinemático em Tempo Real) é composto por uma base de coordenadas conhecidas, que através de um link de rádio envia informações (correções) para o receptor móvel (rover), que faz o processamento dos dados em
-tempo real. 
-
 # MONTAGEM
 
 Antes de montar a estação completamente pela primeira vez, recomenda-se a familiarização completa com os [Componentes do GPS Trimble R4](https://github.com/ITVRoC/GPS-Trimble-RTK/wiki/Componentes-GPS-Trimble-RTK.)
@@ -124,9 +107,34 @@ Após a estação estiver completamente montada, é possível realizar o levanta
 
 *  FastStatic - Um levantamento FastStatic é um levantamento pós processado que usa ocupações de até 20 minutos para coletar dados GNSS brutos. Os dados são pós processados para obtenção de precisões abaixo do centímetro. Tipicamente, os tempos de ocupação variam com base no número de satélites. Requer-se no mínimo quatro satélites.
 
-# Controladora
+## MÉTODOS DE POSICIONAMENTO - GPS 
+
+O GPS possui 3 métodos para calcular a posição do receptor, sendo eles:
+
+### Absoluto
+Utiliza o receptor isoldado, realizando medições de pseudodistância sem nenhum tipo de correção.
+
+### Relativo
+O  método de posicionamento relativo é aquele em que as observações são realizadas por, pelo menos, dois receptores GPS, sendo um instalado em um local cujas coordenadas são conhecidas (estação de referência) e outro nos pontos a determinar (estação móvel), formando assim um vetor ou linha de base. Para o cálculo do vetor formado são usadas as equações da pseudodistância através do código e da fase portadora.
+
+### Diferencial 
+
+O posicionamento diferencial (DGPS) consiste no posicionamento de uma estação móvel, por meio de correções diferenciais de pseudodistâncias, geradas por uma estação de referência através do protocolo de comunicação RTCM (Radio Technical Commission for Maritime Services). Provém alta precisão, podendo fornecer erros na escala de centímetros. 
+
+Dentro do método diferencial existe ainda o sistema **RTK**. O sistema RTK (Posicionamento Cinemático em Tempo Real) é composto por uma base de coordenadas conhecidas, que através de um link de rádio envia informações (correções) para o receptor móvel (rover), que faz o processamento dos dados em
+tempo real. 
+
+
+# CONTROLADORA
 
 Para realizar algum levantamento, é necessário utilizar um tipo de levantamento e um trabalho. O tipo de levantamento diz respeito as carácteristicas principais do levantamento. O trabalho é o local onde os dados colhidos serão armazenados e onde é possível realizar algumas configurações sobre os dados colhidos.
 
-O tipo de levantamento RTK já está configurado. 
+O levantamento no estilo RTK já está configurado e disponível para uso na controladora. Caso necessário, é possível criar um estilo de levantamento diferente com método diferente do RTK. Para isto, basta seguir o seguinte [tutorial.](https://github.com/ITVRoC/GPS-Trimble-RTK/blob/master/Documentation/R4%20%E2%80%93%20CRIA%C3%87%C3%83O%20DE%20UM%20ESTILO%20DE%20LEVANTAMENTO%20RTK%20NO%20TRIMBLE%20ACC.pdf). Recomenda-se que haja a criação de um novo trabalho para cada levantamento com o GPS. Isto irá manter os dados obtido melhor organizados e existem pequenas configurações importantes para cada trabalho para garantir o máximo de precisão.
+
+## Criação de um trabalho
+
+Para criar um trabalho, entre no aplicativo Trimble Access e clique no ícone _Levantamento Geral_.
+
+![image](https://user-images.githubusercontent.com/44469467/62882867-37cc4500-bd09-11e9-933c-a622fb71af97.png)
+
 
