@@ -41,7 +41,7 @@ Porém outros tipos de mensagens também podem ser utilizadas.
 
 Na seção "Port settings" altere a opção "Parity" da porta a ser utiliza para "None". Após selecionar todas as mensagens desejadas, pressione "Aplicar" e em seguida "OK".
 
-# Leitura dos dados NMEA 
+# LEITURA DAS MENSAGENS NMEA 
 
 É possível realizar o monitoramento das mensagens através do Windows e linux. 
 
@@ -90,6 +90,19 @@ Para utilizar o GPS no ROS é necessário que o GPS esteja configurado com a men
 ```sh
 $ rosrun nmea_navsat_driver nmea_serial_driver _port:=/dev/ttyUSB0 _baud:=38400
 ```
-O tópico /fix possúi informações sobre localização. O /vel sobre a velocidade do GPS (O pacote não calcula a velocidade de acordo com as posições. É necessário que o próprio GPS disponibilize tal informação).
+O tópico /fix possúi informações sobre localização. O /vel sobre a velocidade do GPS (O pacote não calcula a velocidade de acordo com as posições. É necessário que o próprio GPS disponibilize tal informação). O tópico /time_reference possui o timestamp do GPS.
 
+# SALVAR MENSAGENS 
 
+É possível salvar as mensagens NMEA ou latitude e longitude impressas no terminal para posterior análise. Para isso, uma alternativa é o comando _tee._ Pode-se usar em conjunto com o comando _tee_ o comando _timeout_, para ter o controle do tempo que as mensagens serão salvas. 
+
+* Para salvar direto do ROS:
+
+```sh
+$ timeout 10s rostopic echo /fix | tee ~/Documents/Logs/Mensagem_ROS_GPS  # Salva 10 segundo das mensagens do tópico /fix do terminal. O arquivo será salvo na pasta Logs com o nome de Mensagem_ROS_GPS
+```
+ * Para salvar as mensagens NMEA antes de serem processadas pelo pacote NMEA_navsat_driver:
+
+```sh
+$ timeout 10s cat /dev/ttyUSB0 | tee ~/Documents/Logs/Mensagem_NMEA_GPS  # Salva 10 segundo das mensagens das mensagens NMEA
+```
