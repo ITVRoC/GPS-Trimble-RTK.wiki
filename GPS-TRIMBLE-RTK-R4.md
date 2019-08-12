@@ -82,7 +82,7 @@ Além disso, ele possui apenas um botão. Pressione o botão para ligar, desliga
 
 ![image](https://user-images.githubusercontent.com/44469467/62215253-f6d54780-b37c-11e9-8536-c3a0930d8b38.png)
 
-** OBS: ** Ao manter pressionado o botão para desligar o GPS, o LED de satélites irá piscar indicando que se já se passou 2 segundos.
+** OBS: ** Ao mantAer pressionado o botão para desligar o GPS, o LED de satélites irá piscar indicando que se já se passou 2 segundos.
 
 ### LEDs
 
@@ -126,5 +126,7 @@ Após a estação estiver completamente montada, é possível realizar o levanta
 
 # Controladora
 
+Para realizar algum levantamento, é necessário utilizar um tipo de levantamento e um trabalho. O tipo de levantamento diz respeito as carácteristicas principais do levantamento. O trabalho é o local onde os dados colhidos serão armazenados e onde é possível realizar algumas configurações sobre os dados colhidos.
 
+O tipo de levantamento RTK já está configurado. 
 
