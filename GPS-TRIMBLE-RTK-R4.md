@@ -29,7 +29,7 @@ A antena do rádio deve ser montada no local mais alto possível, com o aumento 
 
 ![Montagem completa](https://user-images.githubusercontent.com/44469467/62783274-6db3c400-ba92-11e9-8105-af364ffa3018.png)
 
-Para a alimentação da Base, deve-se utilizar uma bateria de 12v DC. Caso esteja utilizando um conversor DC/DC, conecte à sua saída de 12V. **IMPORTANTE: ** Conferir a polaridade da ligação antes de ligar a bateria ao sistema. Para mais informação veja a [alimentação do sistema.](https://github.com/ITVRoC/GPS-Trimble-RTK/wiki/Componentes-GPS-Trimble-RTK#alimenta%C3%A7%C3%A3o) 
+Para a alimentação da Base, deve-se utilizar uma bateria de 12v DC. Caso esteja utilizando um conversor DC/DC, conecte à sua saída de 12V. **IMPORTANTE:** Conferir a polaridade da ligação antes de ligar a bateria ao sistema. Para mais informação veja a [alimentação do sistema.](https://github.com/ITVRoC/GPS-Trimble-RTK/wiki/Componentes-GPS-Trimble-RTK#alimenta%C3%A7%C3%A3o) 
 
 Em alguns casos, apenas a bateria externa não será suficiente para o funcionamento correto do GPS, logo, deve-se utilizar a bateria do GPS BASE junto com a alimentação da bateria. 
 
@@ -129,12 +129,148 @@ tempo real.
 
 Para realizar algum levantamento, é necessário utilizar um tipo de levantamento e um trabalho. O tipo de levantamento diz respeito as carácteristicas principais do levantamento. O trabalho é o local onde os dados colhidos serão armazenados e onde é possível realizar algumas configurações sobre os dados colhidos.
 
-O levantamento no estilo RTK já está configurado e disponível para uso na controladora. Caso necessário, é possível criar um estilo de levantamento diferente com método diferente do RTK. Para isto, basta seguir o seguinte [tutorial.](https://github.com/ITVRoC/GPS-Trimble-RTK/blob/master/Documentation/R4%20%E2%80%93%20CRIA%C3%87%C3%83O%20DE%20UM%20ESTILO%20DE%20LEVANTAMENTO%20RTK%20NO%20TRIMBLE%20ACC.pdf). Recomenda-se que haja a criação de um novo trabalho para cada levantamento com o GPS. Isto irá manter os dados obtido melhor organizados e existem pequenas configurações importantes para cada trabalho para garantir o máximo de precisão.
+O levantamento no estilo RTK já está configurado e disponível para uso na controladora. Caso necessário, é possível criar um estilo de levantamento diferente com método diferente do RTK. Para isto, basta seguir o seguinte [tutorial](https://github.com/ITVRoC/GPS-Trimble-RTK/blob/master/Documentation/R4%20%E2%80%93%20CRIA%C3%87%C3%83O%20DE%20UM%20ESTILO%20DE%20LEVANTAMENTO%20RTK%20NO%20TRIMBLE%20ACC.pdf). Recomenda-se que haja a criação de um novo trabalho para cada levantamento com o GPS. Isto irá manter os dados obtido melhor organizados e existem pequenas configurações importantes para cada trabalho para garantir o máximo de precisão.
 
 ## Criação de um trabalho
 
-Para criar um trabalho, entre no aplicativo Trimble Access e clique no ícone _Levantamento Geral_.
+Para criar um trabalho:
+
+* Entre no aplicativo Trimble Access e clique no ícone _Levantamento Geral_.
+
+***
 
 ![image](https://user-images.githubusercontent.com/44469467/62882867-37cc4500-bd09-11e9-933c-a622fb71af97.png)
+
+***
+
+* Clique em _Trabalhos_ e em seguida _Novo trabalho_.
+
+***
+
+![image](https://user-images.githubusercontent.com/44469467/62942612-09a14080-bdaf-11e9-987c-d645a0be3957.png)
+
+***
+
+* Entre com um nome do trabalho e, em seguida, na aba _Propriedades_, clique no espaço para a escolha do sistema de coordenadas.  
+
+***
+
+![image](https://user-images.githubusercontent.com/44469467/62943546-1a52b600-bdb1-11e9-8310-bc1e603620e8.png)
+
+***
+
+* Selecione a opção _Selecionar na biblioteca_
+
+***
+
+![image](https://user-images.githubusercontent.com/44469467/62943740-8d5c2c80-bdb1-11e9-8bdf-b464328f460a.png)
+
+***
+
+* Na aba _Sistema_ selecione a opção _UTM_.
+* Na aba _Zona_ selecione a opção _23 South_.
+* Na aba _Datum_ selecione o datum a ser utilizado. Recomenda-se o uso do WGS 1984 ou Sirgas2000. 
+
+Por padrão, o IBGE adota o Sirgas2000 como sistema geodésico de referência no Brasil. Devido a isso, documentos oficiais que forem gerados utilizando o GPS devem ser realizados com esse datum pois o uso de outros sistemas podem provocar inconsistências e imprecisões na combinação de diferentes bases de dados georreferenciadas. É importante ressaltar que caso utilize outro datum para algum documento oficial, não será possível fazer qualquer tipo de questionamento legal, nem fornecer/receber dados das concessionárias de serviços públicos para recebimento ou prestação de serviços.
+
+Outro ponto importante é a relação entre o Sirgas2000 e o WGS84. Atualmente ambos são iguais, sendo assim, os levantamentos realizados em ambos vão apresentar resultados iguais.  Portanto, basta o usuário referir seus resultados ao SIRGAS2000 que, automaticamente, estará gerando resultados em WGS 84 (e vice-versa).
+
+* Na aba _Coordenadas_ selecione a opção _Grade_.
+* Na aba _Altura do projeto_ coloque a haltitude do projeto.
+* Clique em _Armazenar_
+
+![image](https://user-images.githubusercontent.com/44469467/62949963-92bf7400-bdbd-11e9-9484-9122f29adbea.png)
+
+***
+
+* Selecione a aba _Metros_ e deixe as configurações como mostradas na imagem abaixo:
+
+***
+
+![image](https://user-images.githubusercontent.com/44469467/62950348-3ad53d00-bdbe-11e9-9807-47f5a1dc6537.png)
+
+***
+
+* Clique no ícone _1/2_ e deixe as configurações como mostradas na imagem abaixo:
+
+***
+
+![image](https://user-images.githubusercontent.com/44469467/62950451-6fe18f80-bdbe-11e9-8221-b9e1652f005f.png)
+
+***
+
+* Clique em _Aceitar_ para salvar o trabalho.
+
+***
+
+# INICIANDO UM LEVANTAMENTO
+
+Antes de realizar um levantamento com a estação total é necessário que os seguintes pontos estejam feitos:
+
+**1.** A estação completa esteja montada e ligada (Base e Rover).
+
+**2.** O estilo de levantamento já esteja devidamente configurado.
+
+**3.** O trabalho a ser utilizado esteja criado/configurado.
+
+Após todos os requisitos acima serem atendidos basta seguir os passo abaixo:
+
+* No menu principal, selecione a opção _Levantamento Geral_.
+* Selecione a opção _Trabalhos_ e em seguida _Abrir trabalho_.
+* Selecione o trabalho desejado para o levantamento.
+* Volte ao menu do _Levantamento Geral_.
+* Selecione a opção _Medir_.
+
+***
+
+![image](https://user-images.githubusercontent.com/44469467/62960681-95c45f80-bdd1-11e9-988c-58a073da6491.png)
+
+***
+
+* Escolha o tipo de lavantamento desejado. O levantamento _RTK_ já possui todas as configurações necessárias para realizar um levantamento RTK.
+ 
+***
+
+![image](https://user-images.githubusercontent.com/44469467/62961018-55191600-bdd2-11e9-9178-a1f69f536ae2.png)
+
+***
+
+* Escolha a opção _Inic base receptor_.
+
+***
+
+![image](https://user-images.githubusercontent.com/44469467/62961162-9a3d4800-bdd2-11e9-8362-dce422f16da7.png)
+
+***
+
+* Digite em _Nome ponto_ um nome para a base a ser incializada e em seguida clique no ícone > ao seu lado.
+
+***
+
+![image](https://user-images.githubusercontent.com/44469467/62961447-28b1c980-bdd3-11e9-9823-5c6e296a8086.png)
+
+***
+
+* Escolha a opção _Teclar_.
+
+***
+
+![image](https://user-images.githubusercontent.com/44469467/62961518-4848f200-bdd3-11e9-85cc-54607a8e1c9b.png)
+
+***
+
+* Entre com as coordenadas do local da base.
+
+Se você souber as coordenadas do ponto onde está estacionado o receptor base, digite as nos campos _Norte, Leste_ e _Elevação_. As coordenadas utilizadas acima podem ser ser obtidas ao clicar no botão _Aqui_, porém este método utiliza de um método de posicionamento absoluto para encontrar as coordenadas da base, sendo assim o menos preciso. Outra alternativa é a utilização de pontos de referencia geodésicos. Neste método é necessário que a base esteja sobre um ponto geodésico conhecido. Estes pontos podem ser encontrados através do [banco de dados do IBGE](http://www.bdg.ibge.gov.br/appbdg/). Como exemplo, a UFOP possui um ponto geodésico com coordenadas conhecidas e verificadas pelo IBGE: o ponto [8121309](http://www.bdg.ibge.gov.br/bdg/pdf/relatorio.asp?L1=8121309)
+
+***
+
+![image](https://user-images.githubusercontent.com/44469467/62963685-df17ad80-bdd7-11e9-9fd4-ed6b208c2ef2.png)
+
+***
+
+**OBS:** Vale ressaltar que a acurácia do levantamento está diretamente relacionada à precisão das coordenadas inseridas para a base.
+
+
 
 
