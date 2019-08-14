@@ -25,7 +25,7 @@
 * Adaptador USB / Lemo de 7 pinos
 * Adaptador Trimble Serial / Lemo de 7 pinos
 * Cabo Trimble Serial / Serial
-* Adptador Xt / Cabo fit (Possui fusível)  
+* Adaptador Xt / Cabo fit (Possui fusível)  
 * Cabo de 3 terminais: Serial, Lemo de 5 pinos e Adaptador Xt para baterias 
 * Cabo de 3 terminais: Lemo de 7 pinos, Lemo de 5 pinos e Adaptador Xt para baterias
 * Adaptador Serial / Porta de 8 pinos ( Para encaixe na controladora)
