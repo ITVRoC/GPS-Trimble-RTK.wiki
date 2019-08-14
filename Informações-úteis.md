@@ -57,9 +57,11 @@ Após a estação estiver completamente montada, é possível realizar o levanta
 O GPS possui 3 métodos para calcular a posição do receptor, sendo eles:
 
 ### Absoluto
+
 Utiliza o receptor isolado, realizando medições de pseudodistância sem nenhum tipo de correção.
 
 ### Relativo
+
 O  método de posicionamento relativo é aquele em que as observações são realizadas por, pelo menos, dois receptores GPS, sendo um instalado em um local cujas coordenadas são conhecidas (estação de referência) e outro nos pontos a determinar (estação móvel), formando assim um vetor ou linha de base. Para o cálculo do vetor formado são usadas as equações da pseudodistância através do código e da fase portadora.
 
 ### Diferencial 
@@ -68,3 +70,19 @@ O posicionamento diferencial (DGPS) consiste no posicionamento de uma estação 
 
 Dentro do método diferencial existe ainda o sistema **RTK**. O sistema RTK (Posicionamento Cinemático em Tempo Real) é composto por uma base de coordenadas conhecidas, que através de um link de rádio envia informações (correções) para o receptor móvel (rover), que faz o processamento dos dados em
 tempo real. 
+
+
+
+
+# VÍDEOS
+
+A seguir há vários vídeos que podem ser utilizados para ajudar na utilização e configuração do GPS Trimble R4. É importante ressaltar que nem todos os vídeos possuem o mesmo software ou materiais utilizados no GPS do laboratório. 
+
+  *  [Iniciando um levantamento em tempo real com o R4 RTK pelo software TRIMBLE Survey Controller](https://www.youtube.com/watch?v=qGWluP9zQo8) 
+  * [Montagem do receptor GNSS BASE TRIMBLE R4 RTK com rádio externo TDL-450H](https://www.youtube.com/watch?v=0pPLLHCEqLw)
+  * [Montagem do receptor GNSS ROVER TRIMBLE R4 RTK (rádio interno) com coletora TSC2](https://www.youtube.com/watch?v=B4jl4sDqHu8)
+  * [Finalizando o levantamento e desmontando o conjunto de receptores GNSS TRIMBLE R4 RTK](https://www.youtube.com/watch?v=oWcrMbk10mA)
+  * [Utilização da tecnologia RTX no receptor GNSS SPECTRA SP-60](https://www.youtube.com/watch?v=XeTWWIAIV_o)
+  * [Como Iniciar Levantamento Topográfico com RTK Trimble](https://www.youtube.com/watch?v=2ugN0bWWjk8&t=16s)
+
+
