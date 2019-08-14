@@ -6,7 +6,7 @@ Para utilizar o GPS com ROS, é necessário configurar as portas do ROVER para q
 
 
 
-Para conectar o ROVER no computador, basta utilizar uma de suas portas de dados (1 ou 2). É necessário utilizar um adaptador caso o computador utilizado não possua entrada para porta serial. Dentre vários adaptadores utilizados, o único que funcionou com os dispositivos TRIMBLE (GPS RTK e o GPS da trimble utilizado no Seekur Jr), foi o mostrado abaixo:
+Para conectar o ROVER no computador, basta utilizar uma de suas portas de dados (1 ou 2). É necessário utilizar um adaptador caso o computador utilizado não possua entrada para porta serial. Dentre vários adaptadores utilizados, o único que funcionou com os dispositivos TRIMBLE (GPS RTK e o GPS da Trimble utilizado no Seekur Jr), foi o mostrado abaixo:
 
 ![Adaptador serial](https://user-images.githubusercontent.com/44469467/62157631-ffc60a80-b2e3-11e9-9745-b3615403b6c1.png)
 
@@ -43,11 +43,11 @@ Na seção "Port settings" altere a opção "Parity" da porta a ser utiliza para
 
 # LEITURA DAS MENSAGENS NMEA 
 
-É possível realizar o monitoramento das mensagens através do Windows e linux. 
+É possível realizar o monitoramento das mensagens através do Windows e Linux. 
 
 ## Windows 
 
-Para o Windows foi utilizado o programa [Visual GPS View](https://www.visualgps.net/#visualgpsview-content), que permite vizualizar as mensagens NMEA vindas da porta serial, latitude, longitude, altitude, informações sobre o número de satélites e etc. Para utilizar, basta instalar o programa, conectar o GPS ao computador e utilizar o programa para realizar a leitura do GPS.
+Para o Windows foi utilizado o programa [Visual GPS View](https://www.visualgps.net/#visualgpsview-content), que permite visualizar as mensagens NMEA vindas da porta serial, latitude, longitude, altitude, informações sobre o número de satélites e etc. Para utilizar, basta instalar o programa, conectar o GPS ao computador e utilizar o programa para realizar a leitura do GPS.
 
 ## Linux 
 
@@ -90,7 +90,7 @@ Para utilizar o GPS no ROS é necessário que o GPS esteja configurado com a men
 ```sh
 $ rosrun nmea_navsat_driver nmea_serial_driver _port:=/dev/ttyUSB0 _baud:=38400
 ```
-O tópico /fix possúi informações sobre localização. O /vel sobre a velocidade do GPS (O pacote não calcula a velocidade de acordo com as posições. É necessário que o próprio GPS disponibilize tal informação). O tópico /time_reference possui o timestamp do GPS.
+O tópico /fix possui informações sobre localização. O /vel sobre a velocidade do GPS (O pacote não calcula a velocidade de acordo com as posições. É necessário que o próprio GPS disponibilize tal informação). O tópico /time_reference possui o timestamp do GPS.
 
 # SALVAR MENSAGENS 
 
