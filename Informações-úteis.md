@@ -1,4 +1,4 @@
-# CARACTERISTICAS GPS R4
+# CARACTERÍSTICAS GPS R4
 
 ## Painel Frontal
 
@@ -10,7 +10,7 @@ Além disso, ele possui apenas um botão. Pressione o botão para ligar, desliga
 
 ![image](https://user-images.githubusercontent.com/44469467/62215253-f6d54780-b37c-11e9-8536-c3a0930d8b38.png)
 
-** OBS: ** Ao mantAer pressionado o botão para desligar o GPS, o LED de satélites irá piscar indicando que se já se passou 2 segundos.
+** OBS: ** Ao manter pressionado o botão para desligar o GPS, o LED de satélites irá piscar indicando que se já se passou 2 segundos.
 
 ### LEDs
 
@@ -31,11 +31,11 @@ Para mais informações sobre a função de cada pino, veja o manual do fabrican
 Visando a a integração do Rover em uma plataforma robótica móvel, é importante considerar as seguintes características do GPS:
 
 * Peso: 1.34 Kg
-* Dimensões: 19.0 cm de diâmetro e 11.2 cm de altura (considerando conectores). Porém recomenda-se a utilização de alguma hasate para aumentar a altura total.
+* Dimensões: 19.0 cm de diâmetro e 11.2 cm de altura (considerando conectores). Porém recomenda-se a utilização de alguma haste para aumentar a altura total.
 * Alimentação: 11 - 28 V DC na porta 1.
 * Tempo de operação utilizando apenas bateria interna: O tempo de operação pode variar de 3.7 horas (3 horas e 40 minutos) a 5.8 horas (5 horas e 50 minutos). O tempo de duração vai depender diretamente do modo de operação do GPS, sendo o modo RTK o que mais consume e o modo apenas receptor o que menos consume.
 * Temperatura de operação: -40ºC a 65ºC
-* Resistência: Resistência a água e poeira IP67 com proteção a submerção temporária de até 1 metro na água.
+* Resistência: Resistência a água e poeira IP67 com proteção a submersão temporária de até 1 metro na água.
 * Output:  NMEA-0183: AVR; GGA; GSA; GST; GSV; PTNL,GGK; PTNL,GGK_SYNC; HDT; PTNL,PJK; PTNL,PJT; RMC, ROT; PTNL,VGK; VHD; VTG; ZDA; GSOF (Trimble Binary Streamed Output); RT17;   
 * Comunicação: Duas portas seriais RS-232 com baudrate de até 115200. Normalmente utiliza-se 38400.
 * Inicialização pode ser realizada em movimento ou não, tendo tempo de até 20s. 
@@ -46,7 +46,7 @@ Visando a a integração do Rover em uma plataforma robótica móvel, é importa
 
 Após a estação estiver completamente montada, é possível realizar o levantamento da posição através da controladora. Para isso, ligue os dois GPS, pressionando os botões Além do método RTK, estão disponíveis os seguintes tipos de levantamento:
 
-* RTK e Preenchiemento - Este tipo de levantamento permite continuar um levantamento cinemático quando um contato de rádio é perdido. Os dados de preenchimento devem ser pós-processados.
+* RTK e Preenchimento - Este tipo de levantamento permite continuar um levantamento cinemático quando um contato de rádio é perdido. Os dados de preenchimento devem ser pós-processados.
 
 * RTK e Registro de dados - Este tipo de levantamento registra dados GNSS não processados durante um levantamento RTK.
 
@@ -57,7 +57,7 @@ Após a estação estiver completamente montada, é possível realizar o levanta
 O GPS possui 3 métodos para calcular a posição do receptor, sendo eles:
 
 ### Absoluto
-Utiliza o receptor isoldado, realizando medições de pseudodistância sem nenhum tipo de correção.
+Utiliza o receptor isolado, realizando medições de pseudodistância sem nenhum tipo de correção.
 
 ### Relativo
 O  método de posicionamento relativo é aquele em que as observações são realizadas por, pelo menos, dois receptores GPS, sendo um instalado em um local cujas coordenadas são conhecidas (estação de referência) e outro nos pontos a determinar (estação móvel), formando assim um vetor ou linha de base. Para o cálculo do vetor formado são usadas as equações da pseudodistância através do código e da fase portadora.
