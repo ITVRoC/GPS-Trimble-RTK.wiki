@@ -25,7 +25,7 @@ Após a montagem, conecte a saída da antena ao rádio TDL450H (Entrada de rosca
 
 ![Conexão GPS Base](https://user-images.githubusercontent.com/44469467/62783207-4ceb6e80-ba92-11e9-8992-ffded1260664.png)
 
-A antena do rádio deve ser montada no local mais alto possível, com o aumento de duas vezes da altura da antena, o sinal melhora em 40%. É possível ajustar a altura da antena de rádio atravéz da haste de apoio a até 2.5m.
+A antena do rádio deve ser montada no local mais alto possível, com o aumento de duas vezes da altura da antena, o sinal melhora em 40%. É possível ajustar a altura da antena de rádio através da haste de apoio a até 2.5m.
 
 ![Montagem completa](https://user-images.githubusercontent.com/44469467/62783274-6db3c400-ba92-11e9-8105-af364ffa3018.png)
 
@@ -41,12 +41,12 @@ Em alguns casos, apenas a bateria externa não será suficiente para o funcionam
 Componentes necessário:
 
 * GNSS RTK R4 - ROVER (Nº de Série - 94443-36)
-* Bastão de duas secções
+* Bastão de duas seções
 * Antena de rádio interna
-* Tripé para o rover, caso necessário
+* Tripé para o Rover, caso necessário
 * Suporte para controladora
 
-Primeiramente, conectar a antena de rádio ao GPS ROVER. Em seguida, encaixá-lo no bastão de duas secções. Caso preciso, utilizar o bipé do rover para mante-lo fixo em algum ponto. Após a montagem, conectar a bateria no GPS ROVER. **OBS: Nunca ligar o GPS ROVER sem antes conectar a antena.**
+Primeiramente, conectar a antena de rádio ao GPS ROVER. Em seguida, encaixá-lo no bastão de duas seções. Caso preciso, utilizar o bipé do Rover para mantê-lo fixo em algum ponto. Após a montagem, conectar a bateria no GPS ROVER. **OBS: Nunca ligar o GPS ROVER sem antes conectar a antena.**
 
 ![image](https://user-images.githubusercontent.com/44469467/62787650-8c6a8880-ba9b-11e9-8af9-ddeee6576b12.png)
 
@@ -55,7 +55,7 @@ Primeiramente, conectar a antena de rádio ao GPS ROVER. Em seguida, encaixá-lo
 
 # LEVANTAMENTO ATRAVÉS DA CONTROLADORA
 
-Para realizar algum levantamento, é necessário utilizar um tipo de levantamento e um trabalho. O tipo de levantamento diz respeito as carácteristicas principais do levantamento. O trabalho é o local onde os dados colhidos serão armazenados e onde é possível realizar algumas configurações sobre os dados colhidos.
+Para realizar algum levantamento, é necessário utilizar um tipo de levantamento e um trabalho. O tipo de levantamento diz respeito as características principais do levantamento. O trabalho é o local onde os dados colhidos serão armazenados e onde é possível realizar algumas configurações sobre os dados colhidos.
 
 O levantamento no estilo RTK já está configurado e disponível para uso na controladora. Caso necessário, é possível criar um estilo de levantamento diferente com método diferente do RTK. Para isto, basta seguir o seguinte [tutorial](https://github.com/ITVRoC/GPS-Trimble-RTK/blob/master/Documentation/R4%20%E2%80%93%20CRIA%C3%87%C3%83O%20DE%20UM%20ESTILO%20DE%20LEVANTAMENTO%20RTK%20NO%20TRIMBLE%20ACC.pdf). Recomenda-se que haja a criação de um novo trabalho para cada levantamento com o GPS. Isto irá manter os dados obtido melhor organizados e existem pequenas configurações importantes para cada trabalho para garantir o máximo de precisão.
 
@@ -104,7 +104,7 @@ Por padrão, o IBGE adota o Sirgas2000 como sistema geodésico de referência no
 Outro ponto importante é a relação entre o Sirgas2000 e o WGS84. Atualmente ambos são iguais, sendo assim, os levantamentos realizados em ambos vão apresentar resultados iguais.  Portanto, basta o usuário referir seus resultados ao SIRGAS2000 que, automaticamente, estará gerando resultados em WGS 84 (e vice-versa).
 
 * Na aba _Coordenadas_ selecione a opção _Grade_.
-* Na aba _Altura do projeto_ coloque a haltitude do projeto.
+* Na aba _Altura do projeto_ coloque a altitude do projeto.
 * Clique em _Armazenar_
 
 ![image](https://user-images.githubusercontent.com/44469467/62949963-92bf7400-bdbd-11e9-9484-9122f29adbea.png)
@@ -135,7 +135,7 @@ Outro ponto importante é a relação entre o Sirgas2000 e o WGS84. Atualmente a
 
 ## Inicializando a Base RTK
 
-Antes de realizar um levantamento com a estação total é necessário que a Base RTK seja inciada. Para isso, os seguintes pontos devem ser atendidos antes:
+Antes de realizar um levantamento com a estação total é necessário que a Base RTK seja iniciada. Para isso, os seguintes pontos devem ser atendidos antes:
 
 **1.** A estação completa esteja montada e ligada (Base e Rover).
 
@@ -157,7 +157,7 @@ Após todos os requisitos acima serem atendidos basta seguir os passo abaixo:
 
 ***
 
-* Escolha o tipo de lavantamento desejado. O levantamento _RTK_ já possui todas as configurações necessárias para realizar um levantamento RTK.
+* Escolha o tipo de levantamento desejado. O levantamento _RTK_ já possui todas as configurações necessárias para realizar um levantamento RTK.
  
 ***
 
@@ -173,7 +173,7 @@ Após todos os requisitos acima serem atendidos basta seguir os passo abaixo:
 
 ***
 
-* Digite em _Nome ponto_ um nome para a base a ser incializada e em seguida clique no ícone > ao seu lado.
+* Digite em _Nome ponto_ um nome para a base a ser inicializada e em seguida clique no ícone > ao seu lado.
 
 ***
 
@@ -250,7 +250,7 @@ Se você souber as coordenadas do ponto onde está estacionado o receptor base, 
 
 ***
 
-* No campo _Nome ponto_, digite o nome do ponto a ser medido. Em _Método_ escolha o método desejado. Em _Alt. Antena_ digite a altura do rover, sendo possível escolher qual para qual referencial será utilizado para tal medida em _Medido para_ (Centro do ressalto amarelo, Base da montagem e etc.).
+* No campo _Nome ponto_, digite o nome do ponto a ser medido. Em _Método_ escolha o método desejado. Em _Alt. Antena_ digite a altura do Rover, sendo possível escolher qual para qual referencial será utilizado para tal medida em _Medido para_ (Centro do ressalto amarelo, Base da montagem e etc.).
 
 ***
 
@@ -258,7 +258,7 @@ Se você souber as coordenadas do ponto onde está estacionado o receptor base, 
 
 ***
 
-Nesta mesma tela há informações importantes refente à precisão do lenvantamento, sendo o termo _A:_ a informação da precisão Horizontal do ponto medido e _V:_ a precisão vertical.
+Nesta mesma tela há informações importantes referente à precisão do levantamento, sendo o termo _A:_ a informação da precisão Horizontal do ponto medido e _V:_ a precisão vertical.
 
 ***
 
@@ -278,17 +278,17 @@ Nesta mesma tela há informações importantes refente à precisão do lenvantam
 
 * É iniciada a contagem de ocupação para o ponto, de acordo com as configurações do estilo de levantamento RTK.
 
-* Após a realização da medida, o software armazena o ponto (caso a opção de auto-armazenar esteja armazenada, caso contrário é necessário clicar no botão _Armazenar_ quando a contagem chegar ao tempo necessário) e incrementa o nome do próximo ponto automáticamente. 
+* Após a realização da medida, o software armazena o ponto (caso a opção de auto-armazenar esteja armazenada, caso contrário é necessário clicar no botão _Armazenar_ quando a contagem chegar ao tempo necessário) e incrementa o nome do próximo ponto automaticamente. 
 
 ### Possíveis erros 
 
 Quando o levantamento for realizado em um local com pouco ou nenhum acesso ao sinal de GPS, a medida do ponto pode falhar. Com isso, alguma mensagem de erro aparece informando a falta de sinal ou a perda de informações da Base. 
 
-Caso esteja no meio da medição de um ponto, a seguinte mensagem aparecerá: "Epóca faltante". Caso aconteça, basta abandonar a medição do ponto, e tentar realizar a medição novamente. Outro fator que pode ajudar é rotacionar o Rover para que sua antena fique em melhor posição. 
+Caso esteja no meio da medição de um ponto, a seguinte mensagem aparecerá: "Época faltante". Caso aconteça, basta abandonar a medição do ponto, e tentar realizar a medição novamente. Outro fator que pode ajudar é rotacionar o Rover para que sua antena fique em melhor posição. 
 
 Se houver a perda da base, basta ir em direção a um local onde haja sinal e esperar a volta da Base. 
 
-Em medições continuas, caso o Rover esteja se locomovendo muito rápido, aparecerá um mensagem de aviso, informando que não será possível realizar a medida enquanto o rover estiver se locomovendo com tal velocidade. 
+Em medições continuas, caso o Rover esteja se locomovendo muito rápido, aparecerá um mensagem de aviso, informando que não será possível realizar a medida enquanto o Rover estiver se locomovendo com tal velocidade. 
 
 **OBS:** Com base em todos os testes realizados até o momento, nota-se que as mensagens NMEA não sofrem com tais problemas de medições. Ao colher os dados NMEA, para garantir a maior precisão, é necessário apenas que a base RTK esteja inicializada, não importando se a controladora está ou não medindo pontos no momento. 
 
