@@ -205,7 +205,9 @@ Outro ponto importante é a relação entre o Sirgas2000 e o WGS84. Atualmente a
 
 # INICIANDO UM LEVANTAMENTO
 
-Antes de realizar um levantamento com a estação total é necessário que os seguintes pontos estejam feitos:
+## Inicializando a Base RTK
+
+Antes de realizar um levantamento com a estação total é necessário que a Base RTK seja inciada. Para isso, os seguintes pontos devem ser atendidos antes:
 
 **1.** A estação completa esteja montada e ligada (Base e Rover).
 
@@ -259,9 +261,9 @@ Após todos os requisitos acima serem atendidos basta seguir os passo abaixo:
 
 ***
 
-* Entre com as coordenadas do local da base.
+* Entre com as coordenadas do local da base. **OBS:** Em _Opções_ é possível alterar o modo de visualização das coordenadas da base.
 
-Se você souber as coordenadas do ponto onde está estacionado o receptor base, digite as nos campos _Norte, Leste_ e _Elevação_. As coordenadas utilizadas acima podem ser ser obtidas ao clicar no botão _Aqui_, porém este método utiliza de um método de posicionamento absoluto para encontrar as coordenadas da base, sendo assim o menos preciso. Outra alternativa é a utilização de pontos de referencia geodésicos. Neste método é necessário que a base esteja sobre um ponto geodésico conhecido. Estes pontos podem ser encontrados através do [banco de dados do IBGE](http://www.bdg.ibge.gov.br/appbdg/). Como exemplo, a UFOP possui um ponto geodésico com coordenadas conhecidas e verificadas pelo IBGE: o ponto [8121309](http://www.bdg.ibge.gov.br/bdg/pdf/relatorio.asp?L1=8121309)
+Se você souber as coordenadas do ponto onde está estacionado o receptor base, digite as nos campos _Norte, Leste_ e _Elevação_. As coordenadas utilizadas acima podem ser ser obtidas ao clicar no botão _Aqui_, porém esta opção utiliza de um método de posicionamento absoluto para encontrar as coordenadas da base, sendo assim o menos preciso. Outra alternativa é a utilização de pontos de referencia geodésicos. Neste método é necessário que a base esteja sobre um ponto geodésico conhecido. Estes pontos podem ser encontrados através do [banco de dados do IBGE](http://www.bdg.ibge.gov.br/appbdg/). Como exemplo, a UFOP possui um ponto geodésico com coordenadas conhecidas e verificadas pelo IBGE: o ponto [8121309](http://www.bdg.ibge.gov.br/bdg/pdf/relatorio.asp?L1=8121309).
 
 ***
 
@@ -271,6 +273,46 @@ Se você souber as coordenadas do ponto onde está estacionado o receptor base, 
 
 **OBS:** Vale ressaltar que a acurácia do levantamento está diretamente relacionada à precisão das coordenadas inseridas para a base.
 
+***
+
+* Clique em _Armazen_ para salvar as coordenadas da Base.
+
+* Em _Alt. antena (Não corrigido):_ digite a distância medida do centro do ressalto amarelo até o chão.
+ 
+***
+
+![image](https://user-images.githubusercontent.com/44469467/63017046-9ad5ed00-be6b-11e9-97c5-7c9cfaec20cf.png)
+
+![image](https://user-images.githubusercontent.com/44469467/63017075-b214da80-be6b-11e9-9658-8e1ee9535a84.png)
+
+***
+
+* Em _Medido para:_ escolha a opção _Centro do ressalto amarelo_.
+
+* Clique em _Início_
+
+***
+
+![image](https://user-images.githubusercontent.com/44469467/63017158-f99b6680-be6b-11e9-974a-21322fdd2894.png)
+
+
+![image](https://user-images.githubusercontent.com/44469467/63017189-0ddf6380-be6c-11e9-8d85-5535c312ab0c.png)
+
+
+***
+
+## Realizando o levantamento
+
+
+* Após ter inicializado a Base, clique em _Medir_
+
+***
+
+
+
+
+
+ 
 
 
 
