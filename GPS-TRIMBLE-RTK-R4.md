@@ -59,6 +59,14 @@ Para realizar algum levantamento, é necessário utilizar um tipo de levantament
 
 O levantamento no estilo RTK já está configurado e disponível para uso na controladora. Caso necessário, é possível criar um estilo de levantamento diferente com método diferente do RTK. Para isto, basta seguir o seguinte [tutorial](https://github.com/ITVRoC/GPS-Trimble-RTK/blob/master/Documentation/R4%20%E2%80%93%20CRIA%C3%87%C3%83O%20DE%20UM%20ESTILO%20DE%20LEVANTAMENTO%20RTK%20NO%20TRIMBLE%20ACC.pdf). Recomenda-se que haja a criação de um novo trabalho para cada levantamento com o GPS. Isto irá manter os dados obtido melhor organizados e existem pequenas configurações importantes para cada trabalho para garantir o máximo de precisão.
 
+Além das configurações, é necessário o número de satelites disponíveis o DOP. Para realizar um levantamento RTK é necessário no mínimo 5 satélites. Já o DOP (Dilution of Precision) é um número que proporciona uma indicação da precisão dos resultados advindos do posicionamento, que está relacionado a distribuição geométrica dos satélites em relação ao GPS e do desvio padrão da medição. 
+
+* DOP = 1       - Ideal
+* DOP ≥ 1 e ≤ 4 - Excelente
+* DOP ≥ 4 e ≤ 6 - Bom
+* DOP > 6 e ≤ 8 - Moderado
+* DOP > 8 - Fraco
+
 ## Criação de um trabalho
 
 Para criar um trabalho:
