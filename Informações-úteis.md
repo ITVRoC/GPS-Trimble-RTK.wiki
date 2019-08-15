@@ -72,7 +72,7 @@ O posicionamento diferencial (DGPS) consiste no posicionamento de uma estação 
 Dentro do método diferencial existe ainda o sistema **RTK**. O sistema RTK (Posicionamento Cinemático em Tempo Real) é composto por uma base de coordenadas conhecidas, que através de um link de rádio envia informações (correções) para o receptor móvel (rover), que faz o processamento dos dados em
 tempo real. O protocólo utilizado para as correções é o RTCM (Radio Technical Comission for Maritime Services).
 
-O método diferencial não provém correções associadas aos receptores, como: Ruídos, interferencias externas nos canais de recepção, multicaminho e incertezas nas estações de referência.
+O método diferencial não provém correções associadas aos receptores, como: Ruídos, interferências externas nos canais de recepção, multicaminho e incertezas nas estações de referência.
 
 
 # VÍDEOS
@@ -90,7 +90,7 @@ A seguir há vários vídeos que podem ser utilizados para ajudar na utilizaçã
 
 Com base nos experimentos realizados no laboratório do ITV, pode-se concluir que:
 
-* Para utilizar o Rover com mensagens NMEA no modo RTK, basta incializar a base. Não é necessário medir o ponto com a controladora. 
+* Para utilizar o Rover com mensagens NMEA no modo RTK, basta inicializar a base. Não é necessário medir o ponto com a controladora. 
 
 * Ao terminar o levantamento RTK, o Rover perde as configurações NMEA da porta.
 
