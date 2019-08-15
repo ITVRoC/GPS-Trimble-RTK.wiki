@@ -52,6 +52,7 @@ Após a estação estiver completamente montada, é possível realizar o levanta
 
 *  FastStatic - Um levantamento FastStatic é um levantamento pós processado que usa ocupações de até 20 minutos para coletar dados GNSS brutos. Os dados são pós processados para obtenção de precisões abaixo do centímetro. Tipicamente, os tempos de ocupação variam com base no número de satélites. Requer-se no mínimo quatro satélites.
 
+
 ## MÉTODOS DE POSICIONAMENTO - GPS 
 
 O GPS possui 3 métodos para calcular a posição do receptor, sendo eles:
@@ -69,9 +70,9 @@ O  método de posicionamento relativo é aquele em que as observações são rea
 O posicionamento diferencial (DGPS) consiste no posicionamento de uma estação móvel, por meio de correções diferenciais de pseudodistâncias, geradas por uma estação de referência através do protocolo de comunicação RTCM (Radio Technical Commission for Maritime Services). Provém alta precisão, podendo fornecer erros na escala de centímetros. 
 
 Dentro do método diferencial existe ainda o sistema **RTK**. O sistema RTK (Posicionamento Cinemático em Tempo Real) é composto por uma base de coordenadas conhecidas, que através de um link de rádio envia informações (correções) para o receptor móvel (rover), que faz o processamento dos dados em
-tempo real. 
+tempo real. O protocólo utilizado para as correções é o RTCM (Radio Technical Comission for Maritime Services).
 
-
+O método diferencial não provém correções associadas aos receptores, como: Ruídos, interferencias externas nos canais de recepção, multicaminho e incertezas nas estações de referência.
 
 
 # VÍDEOS
@@ -84,5 +85,17 @@ A seguir há vários vídeos que podem ser utilizados para ajudar na utilizaçã
   * [Finalizando o levantamento e desmontando o conjunto de receptores GNSS TRIMBLE R4 RTK](https://www.youtube.com/watch?v=oWcrMbk10mA)
   * [Utilização da tecnologia RTX no receptor GNSS SPECTRA SP-60](https://www.youtube.com/watch?v=XeTWWIAIV_o)
   * [Como Iniciar Levantamento Topográfico com RTK Trimble](https://www.youtube.com/watch?v=2ugN0bWWjk8&t=16s)
+
+# EXPERIMENTOS 
+
+Com base nos experimentos realizados no laboratório do ITV, pode-se concluir que:
+
+* Para utilizar o Rover com mensagens NMEA no modo RTK, basta incializar a base. Não é necessário medir o ponto com a controladora. 
+
+* Ao terminar o levantamento RTK, o Rover perde as configurações NMEA da porta.
+
+* Utilizando apenas o Rover, sem estar no modo RTK , a precisão das medidas fica por volta de 15 metros. Com a base RTK inicializada e configurada, a precisão média é de 1.2 metros. Novos experimentos serão realizados com o intuito de aumentar a precisão. 
+
+
 
 
